@@ -3,8 +3,7 @@ package DesignPattern.Creational.Factory;
 // Factory class
 public class NotificationFactory {
     public static Notification createNotification(String type) {
-        if (type == null || type.isEmpty())
-            return null;
+        if (type == null || type.isEmpty()) return null;
         switch (type) {
             case "EMAIL":
                 return new EmailNotification();

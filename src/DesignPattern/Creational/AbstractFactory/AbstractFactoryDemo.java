@@ -1,7 +1,7 @@
 package DesignPattern.Creational.AbstractFactory;
 
 import DesignPattern.Creational.AbstractFactory.ClassicVehicle.ClassicVehicleFactory;
-import DesignPattern.Creational.AbstractFactory.LuxurayVehicle.LuxuryVehicleFactory;
+import DesignPattern.Creational.AbstractFactory.LuxuryVehicle.LuxuryVehicleFactory;
 
 public class AbstractFactoryDemo {
     public static void main(String[] args) {

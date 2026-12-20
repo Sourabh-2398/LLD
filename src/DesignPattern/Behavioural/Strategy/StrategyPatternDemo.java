@@ -23,4 +23,3 @@ public class StrategyPatternDemo {
         bicycle.move();
     }
 }
-

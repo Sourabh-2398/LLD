@@ -27,4 +27,3 @@ public abstract class Vehicle {
         this.moveStrategy = moveStrategy;
     }
 }
-

@@ -7,7 +7,6 @@ public class EmployeeDaoProxy implements EmployeeDao {
     // Constructor initializes the real subject
     public EmployeeDaoProxy() {
         this.employeeDao = new EmployeeDaoImpl();
-
     }
 
     @Override

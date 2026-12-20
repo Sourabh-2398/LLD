@@ -1,4 +1,4 @@
-package DesignPattern.Creational.AbstractFactory.LuxurayVehicle;
+package DesignPattern.Creational.AbstractFactory.LuxuryVehicle;
 
 import DesignPattern.Creational.AbstractFactory.Bike;
 import DesignPattern.Creational.AbstractFactory.Car;
@@ -10,6 +10,7 @@ public class LuxuryVehicleFactory implements VehicleFactory {
     public Car createCar() {
         return new LuxuryCar();
     }
+
     @Override
     public Bike createBike() {
         return new LuxuryBike();

@@ -9,4 +9,3 @@ public class Bus extends Vehicle {
         this.fuelType = "Diesel";
     }
 }
-

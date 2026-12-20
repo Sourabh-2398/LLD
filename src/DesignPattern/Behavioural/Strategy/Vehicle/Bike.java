@@ -9,4 +9,3 @@ public class Bike extends Vehicle {
         this.fuelType = "Petrol";
     }
 }
-

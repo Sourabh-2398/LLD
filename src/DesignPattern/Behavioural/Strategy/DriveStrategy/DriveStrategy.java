@@ -6,4 +6,3 @@ public class DriveStrategy implements MoveStrategy {
         System.out.println("Driving on road");
     }
 }
-

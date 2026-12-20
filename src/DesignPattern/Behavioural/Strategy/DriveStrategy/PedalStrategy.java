@@ -6,4 +6,3 @@ public class PedalStrategy implements MoveStrategy {
         System.out.println("Pedaling on road");
     }
 }
-

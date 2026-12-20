@@ -9,7 +9,8 @@ public class Demo {
         // infoLogProcessor handles INFO logs, passes unhandled logs to errorLogProcessor
         LogProcessor infoLogProcessor = new InfoLogProcessor(errorLogProcessor);
 
-        // debugLogProcessor is the first in the chain (handles DEBUG logs, passes to infoLogProcessor)
+        // debugLogProcessor is the first in the chain (handles DEBUG logs, passes to
+        // infoLogProcessor)
         LogProcessor debugLogProcessor = new DebugLogProcessor(infoLogProcessor);
 
         // The flow for each log:
@@ -19,9 +20,15 @@ public class Demo {
         // 4. If none can handle, the log is ignored.
 
         // Process logs with different levels
-        debugLogProcessor.processLog(LogProcessor.DEBUG_LOG, "This is a debug message."); // Handled by DebugLogProcessor
-        debugLogProcessor.processLog(LogProcessor.INFO_LOG, "This is an info message.");  // Handled by InfoLogProcessor
-        debugLogProcessor.processLog(LogProcessor.ERROR_LOG, "This is an error message."); // Handled by ErrorLogProcessor
-        debugLogProcessor.processLog(999, "This is a message with an unknown log level."); // Not handled by any processor
+        debugLogProcessor.processLog(
+                LogProcessor.DEBUG_LOG, "This is a debug message."); // Handled by DebugLogProcessor
+        debugLogProcessor.processLog(
+                LogProcessor.INFO_LOG, "This is an info message."); // Handled by InfoLogProcessor
+        debugLogProcessor.processLog(
+                LogProcessor.ERROR_LOG,
+                "This is an error message."); // Handled by ErrorLogProcessor
+        debugLogProcessor.processLog(
+                999,
+                "This is a message with an unknown log level."); // Not handled by any processor
     }
 }

@@ -5,7 +5,6 @@ import DesignPattern.Behavioural.Observer.observable.Product;
 public class EmailObserver implements Observer<Product> {
     private String email;
 
-
     public EmailObserver(String email) {
         this.email = email;
     }
@@ -13,8 +12,12 @@ public class EmailObserver implements Observer<Product> {
     @Override
     public void update(Product product) {
         if (product.isInStock()) {
-            System.out.println("Email sent to " + email + ": Product '" + product.getName() + "' is now back in stock!");
+            System.out.println(
+                    "Email sent to "
+                            + email
+                            + ": Product '"
+                            + product.getName()
+                            + "' is now back in stock!");
         }
     }
 }
-

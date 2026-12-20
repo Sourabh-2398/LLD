@@ -9,7 +9,7 @@ public class EmployeeDaoImpl implements EmployeeDao {
     }
 
     @Override
-    public void delete(String Client, int  EmployeeId) throws Exception {
+    public void delete(String Client, int EmployeeId) throws Exception {
         // Implementation for deleting an employee record
         System.out.println("Deleting new row in employeeTable with ID " + EmployeeId);
     }

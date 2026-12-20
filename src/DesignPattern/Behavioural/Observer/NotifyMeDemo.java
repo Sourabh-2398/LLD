@@ -1,9 +1,9 @@
 package DesignPattern.Behavioural.Observer;
 
-import DesignPattern.Behavioural.Observer.observer.EmailObserver;
 import DesignPattern.Behavioural.Observer.observable.Product;
-import DesignPattern.Behavioural.Observer.observer.SMSObserver;
+import DesignPattern.Behavioural.Observer.observer.EmailObserver;
 import DesignPattern.Behavioural.Observer.observer.Observer;
+import DesignPattern.Behavioural.Observer.observer.SMSObserver;
 
 public class NotifyMeDemo {
     public static void main(String[] args) {
@@ -23,4 +23,3 @@ public class NotifyMeDemo {
         product.restock();
     }
 }
-

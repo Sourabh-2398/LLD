@@ -8,15 +8,13 @@ public abstract class LogProcessor {
 
     protected LogProcessor nextProcessor;
 
-    LogProcessor(LogProcessor nextProcessor){
+    LogProcessor(LogProcessor nextProcessor) {
         this.nextProcessor = nextProcessor;
     }
 
-
-
     public void processLog(int loglevel, String logMessage) {
-     if (nextProcessor != null) {
+        if (nextProcessor != null) {
             nextProcessor.processLog(loglevel, logMessage);
-     }
+        }
     }
 }

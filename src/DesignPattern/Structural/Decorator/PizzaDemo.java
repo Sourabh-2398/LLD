@@ -16,7 +16,9 @@ public class PizzaDemo {
         Pizza cheesePizza = new ExtraCheeseDecorator(new BasePizza());
         System.out.println(cheesePizza.getDescription() + " | Cost: Rs" + cheesePizza.getCost());
 
-        Pizza veggieCheesePizza = new ExtraCheeseDecorator(new VeggiePizzaDecorator(new BasePizza()));
-        System.out.println(veggieCheesePizza.getDescription() + " | Cost: Rs" + veggieCheesePizza.getCost());
+        Pizza veggieCheesePizza =
+                new ExtraCheeseDecorator(new VeggiePizzaDecorator(new BasePizza()));
+        System.out.println(
+                veggieCheesePizza.getDescription() + " | Cost: Rs" + veggieCheesePizza.getCost());
     }
 }

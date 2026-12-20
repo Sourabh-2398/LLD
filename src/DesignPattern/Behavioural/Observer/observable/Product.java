@@ -42,4 +42,3 @@ public class Product implements Observable<Product> {
         return inStock;
     }
 }
-

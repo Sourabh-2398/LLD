@@ -6,4 +6,3 @@ public class CreditCardPayment implements PaymentMethod {
         System.out.println("Paid " + amount + " using Credit Card.");
     }
 }
-

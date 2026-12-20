@@ -10,6 +10,7 @@ public class ClassicVehicleFactory implements VehicleFactory {
     public Car createCar() {
         return new ClassicCar();
     }
+
     @Override
     public Bike createBike() {
         return new ClassicBike();

@@ -9,4 +9,3 @@ public class Truck extends Vehicle {
         this.fuelType = "Diesel";
     }
 }
-

@@ -1,5 +1,3 @@
 package DesignPattern.Structural.Proxy;
 
-public class EmployeeDo {
-
-}
+public class EmployeeDo {}

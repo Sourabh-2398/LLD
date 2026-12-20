@@ -1,7 +1,6 @@
 package DesignPattern.Behavioural.ChainOfResponsibility;
 
-public class DebugLogProcessor extends LogProcessor{
-
+public class DebugLogProcessor extends LogProcessor {
 
     DebugLogProcessor(LogProcessor nextProcessor) {
         super(nextProcessor);
@@ -15,5 +14,4 @@ public class DebugLogProcessor extends LogProcessor{
             super.processLog(loglevel, logMessage);
         }
     }
-
 }

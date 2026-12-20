@@ -28,4 +28,3 @@ public class ObjectPoolDemo {
         r3.use();
     }
 }
-

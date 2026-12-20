@@ -20,9 +20,19 @@ public class Circle implements Shape {
     }
 
     // Getters and setters (optional)
-    public int getRadius() { return radius; }
-    public String getColor() { return color; }
-    public void setRadius(int radius) { this.radius = radius; }
-    public void setColor(String color) { this.color = color; }
-}
+    public int getRadius() {
+        return radius;
+    }
 
+    public String getColor() {
+        return color;
+    }
+
+    public void setRadius(int radius) {
+        this.radius = radius;
+    }
+
+    public void setColor(String color) {
+        this.color = color;
+    }
+}

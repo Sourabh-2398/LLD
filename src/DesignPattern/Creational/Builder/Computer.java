@@ -53,6 +53,16 @@ public class Computer {
 
     @Override
     public String toString() {
-        return "Computer [CPU=" + CPU + ", RAM=" + RAM + ", storage=" + storage + ", hasGraphicsCard=" + hasGraphicsCard + ", hasBluetooth=" + hasBluetooth + "]";
+        return "Computer [CPU="
+                + CPU
+                + ", RAM="
+                + RAM
+                + ", storage="
+                + storage
+                + ", hasGraphicsCard="
+                + hasGraphicsCard
+                + ", hasBluetooth="
+                + hasBluetooth
+                + "]";
     }
 }

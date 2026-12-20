@@ -1,4 +1,4 @@
-package DesignPattern.Creational.AbstractFactory.LuxurayVehicle;
+package DesignPattern.Creational.AbstractFactory.LuxuryVehicle;
 
 import DesignPattern.Creational.AbstractFactory.Bike;
 

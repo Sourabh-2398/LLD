@@ -1,7 +1,7 @@
 package DesignPattern.Creational.ObjectPool;
 
-import java.util.Queue;
 import java.util.LinkedList;
+import java.util.Queue;
 
 // Manages a pool of reusable objects
 public class ObjectPool {
@@ -36,4 +36,3 @@ public class ObjectPool {
         return available.size();
     }
 }
-

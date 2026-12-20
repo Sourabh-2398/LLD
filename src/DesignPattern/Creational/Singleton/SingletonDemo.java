@@ -12,7 +12,8 @@ public class SingletonDemo {
         // Thread Safe Singleton
         System.out.println("ThreadSafeSingleton: " + ThreadSafeSingleton.getInstance());
         // Double Checked Locking Singleton
-        System.out.println("DoubleCheckedLockingSingleton: " + DoubleCheckedLockingSingleton.getInstance());
+        System.out.println(
+                "DoubleCheckedLockingSingleton: " + DoubleCheckedLockingSingleton.getInstance());
         // Bill Pugh Singleton
         System.out.println("BillPughSingleton: " + BillPughSingleton.getInstance());
 

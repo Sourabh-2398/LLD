@@ -6,4 +6,3 @@ public class RideStrategy implements MoveStrategy {
         System.out.println("Riding on road");
     }
 }
-
